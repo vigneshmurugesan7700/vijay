@@ -1,0 +1,11 @@
+﻿.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.cache/
+.hf_cache/
+.streamlit/
+.DS_Store
+Thumbs.db
